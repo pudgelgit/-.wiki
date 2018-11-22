@@ -2,4 +2,4 @@ fat:notparseparsenot https://qdct02.baidupcs.com/file/06d68ec2d5767e411bac9a9fa1
 
 dad:notparseparsenot https://github.com/pudgelgit/-/wiki notparseparsenot
 
-ele:notparseparsenot https://github.com/pudgelgit/LiveVideoCollectionServer/wiki notparseparsenot
+ele:notparseparsenot https://github.com/pudgelgit/tempa/wiki notparseparsenot
